@@ -1,0 +1,80 @@
+/*.ag {
+    width: 0;
+    height: 0;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 60px solid rgba(45, 186, 6, 0.698);
+    transition: border-bottom 0.5s ease;
+    animation: animacio_neve 2s infinite;
+    
+}
+.ag:hover {
+    border-bottom: 60px solid rgba(34, 130, 8, 0.698);
+}    
+.torzs {
+    background-color: brown;
+    width: 20px;
+    height: 25px;
+    position: absolute;
+    transform: translate(-50%);
+    margin: auto;
+}
+.karacsonyfa {
+    width: 120px;
+    position: relative;
+
+}
+@keyframes animacio_neve {
+    from {
+        border-bottom: 60px solid rgba(45, 186, 6, 0.698);
+    }
+    to {
+        border-bottom: 60px solid rgba(34, 130, 8, 0.698);
+    }
+}
+*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    color: yellow;
+    
+}
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, #285943 0%,  #102b25 65%);
+}
+.ag1, .ag2, .ag3 {
+    width: 0;
+    height: 0;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    position: relative;
+    
+
+}
+.ag1 {
+    border-bottom: 120px solid rgb(31, 154, 31);
+}
+.ag2 {
+    border-bottom: 100px solid rgb(32, 133, 32);
+    bottom: 50px;
+}
+.ag3 {
+    border-bottom: 90px solid rgb(23, 92, 23);
+    bottom: 90px;
+}
+.torzs1 {
+    background: radial-gradient(circle, #3A2316 50%, #5B3B2A 100%);
+    width: 50px;
+    height: 75px;
+    margin: auto;
+    position: absolute;
+    left: 35px;
+    
+
+    
+}
